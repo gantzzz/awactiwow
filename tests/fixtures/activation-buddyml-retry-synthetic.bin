@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlui>
+  <page id="retry">
+    <navigationBar title="Activation Unavailable"/>
+    <tableView>
+      <section header="Synthetic Retry Notice">
+        <row label="Status" detail="Please retry activation shortly (AW-CLEANROOM-SYNTHETIC-RETRY)."/>
+      </section>
+    </tableView>
+    <buttonBar>
+      <button name="retry" label="Try Again"/>
+    </buttonBar>
+  </page>
+</xmlui>

@@ -1,0 +1,70 @@
+name: ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    container: debian:trixie-slim
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends cmake ninja-build g++ pkg-config libdbus-1-dev libssl-dev libbluetooth-dev zlib1g-dev dbus python3 git
+      - name: Configure
+        run: cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug
+      - name: Build
+        run: cmake --build build -j 4
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: Bulletin sender self-test
+        run: python3 tools/bulletin_send.py selftest
+      - name: Repository hygiene
+        run: bash tools/hygiene_check.sh
+      - name: Shell launcher checks
+        run: bash tests/shell_test.sh
+
+  sanitizers:
+    runs-on: ubuntu-latest
+    container: debian:trixie-slim
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends cmake ninja-build g++ pkg-config libdbus-1-dev libssl-dev libbluetooth-dev zlib1g-dev dbus python3 git
+      - name: Configure
+        run: cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug -DAW_ENABLE_SANITIZERS=ON
+      - name: Build
+        run: cmake --build build -j 4
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: Bulletin sender self-test
+        run: python3 tools/bulletin_send.py selftest
+      - name: Repository hygiene
+        run: bash tools/hygiene_check.sh
+      - name: Shell launcher checks
+        run: bash tests/shell_test.sh
+
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: brew install cmake ninja openssl@3
+      - name: Configure
+        run: |
+          cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug \
+            -DOPENSSL_ROOT_DIR="$(brew --prefix openssl@3)"
+      - name: Build
+        run: cmake --build build -j 3
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: Bulletin sender self-test
+        run: python3 tools/bulletin_send.py selftest
+      - name: Repository hygiene
+        run: bash tools/hygiene_check.sh
+      - name: Shell launcher checks
+        run: bash tests/shell_test.sh

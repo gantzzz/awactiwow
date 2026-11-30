@@ -1,0 +1,54 @@
+awactiwow Source-Available License
+All Rights Reserved — Personal Non-Commercial Use Only
+
+Copyright (c) 2026 gantzzz <moskvicheff@gmail.com>
+All Rights Reserved.
+
+1. Limited Personal Non-Commercial License
+Subject to the terms and restrictions below, the Copyright Holder grants you
+a personal, revocable, non-exclusive, non-transferable, non-sublicensable
+license to view, clone, compile, and run this Software strictly for:
+  (a) private, personal, non-commercial use on hardware that you personally
+      own; and
+  (b) private, non-commercial security or protocol interoperability research.
+
+2. Prohibited Uses (Written Commercial License Required)
+Except as expressly permitted in Section 1, all rights are reserved. Without
+a separate prior written agreement signed by the Copyright Holder, you may NOT:
+  (a) use the Software, in whole or in part, for any commercial purpose,
+      internal business or organizational use, paid activation/repair/support
+      service, or commercial product evaluation or integration;
+  (b) redistribute, republish, mirror, sell, rent, lease, sublicense, or
+      otherwise distribute the Software (source code or compiled binaries,
+      modified or unmodified), including as part of any application, SDK,
+      hardware device, container image, or third-party distribution;
+  (c) create, host, or distribute derivative works, forks, or competing tools
+      or services for third parties; or
+  (d) use the Software or its protocol implementations to train commercial
+      AI/ML models or build commercial interoperability products.
+
+3. Ownership and Contributions
+The Copyright Holder retains sole and exclusive ownership of all right, title,
+and interest in and to the Software, including all intellectual property rights.
+External code contributions are not accepted unless covered by a separate
+written agreement with the Copyright Holder.
+
+4. Commercial Licensing and Acquisition
+For commercial licensing, OEM/SDK integration, custom permissions, or
+intellectual-property acquisition inquiries, contact:
+  moskvicheff@gmail.com
+
+5. Trademarks and Non-Affiliation
+"Apple", "Apple Watch", "watchOS", "App Store", and related names are
+trademarks of Apple Inc. This independent research project is not affiliated
+with, endorsed by, or sponsored by Apple Inc. This Software does not bypass
+Activation Lock or grant unauthorized access to any account or device.
+
+6. Disclaimer of Warranty and Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, HARDWARE BRICKING, DATA
+LOSS, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.

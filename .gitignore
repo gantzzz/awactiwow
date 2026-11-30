@@ -1,0 +1,33 @@
+# Build outputs and editor state
+/build*/
+/build-verify-*/
+/cmake-build-*/
+/dist-*/
+.compile_commands.json
+.DS_Store
+*.o
+*.dSYM/
+
+# Potentially sensitive device state and debug material
+/.awactiwow-bond-key
+/.awactiwow-identity
+/.awactiwow-ids-device
+/.awactiwow-ids-mp
+/.awactiwow-stale-flows
+/.awactiwow-*
+.vscode/
+*.log
+*.pcap
+*.pcap*
+*.pcapng
+*.sealed
+*.key
+*.pem
+*.p12
+*.pfx
+*.mobileprovision
+.env
+.env.*
+/state/
+/secrets/
+/local/

@@ -1,0 +1,11 @@
+.git
+build*
+cmake-build-*
+dist-*
+.DS_Store
+.awactiwow-*
+*.log
+*.pcap
+*.pcapng
+*.key
+*.pem

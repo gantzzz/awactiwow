@@ -1,0 +1,8 @@
+FROM debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends cmake ninja-build g++ pkg-config libdbus-1-dev libssl-dev libbluetooth-dev zlib1g-dev dbus python3 ca-certificates && rm -rf /var/lib/apt/lists/*
+WORKDIR /src
+COPY . .
+RUN cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug \
+    && cmake --build build -j2 \
+    && ctest --test-dir build --output-on-failure \
+    && python3 tools/bulletin_send.py selftest
